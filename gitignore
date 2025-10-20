@@ -1,0 +1,17 @@
+# IntelliJ / Java
+.idea/
+*.iml
+out/
+target/
+bin/
+.DS_Store
+
+# Logs
+*.log
+
+# Build outputs
+*.class
+*.jar
+
+# OS trash
+Thumbs.db
